@@ -1,4 +1,4 @@
-package exception_personalizada.banco;
+package br.com.exception_personalizada.banco;
 
 public class InsufficientFundsException extends Exception {
     

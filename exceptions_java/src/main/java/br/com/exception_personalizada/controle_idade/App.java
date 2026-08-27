@@ -1,4 +1,4 @@
-package exception_personalizada.controle_idade;
+package br.com.exception_personalizada.controle_idade;
 
 public class App {
     
